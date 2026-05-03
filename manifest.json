@@ -1,0 +1,14 @@
+{
+  "name": "VietRide – Đặt xe Việt Nam",
+  "short_name": "VietRide",
+  "description": "Ứng dụng đặt xe Việt Nam nhanh và tiện",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c62828",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
